@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rock Paper Scissors</h1>
+        <div class="choices">
+            <button id="rock" class="choice">✊ Rock</button>
+            <button id="paper" class="choice">✋ Paper</button>
+            <button id="scissors" class="choice">✌️ Scissors</button>
+        </div>
+        <div class="results">
+            <div class="player-choice">
+                <h2>Your Choice</h2>
+                <div id="player-icon" class="icon"></div>
+            </div>
+            <div class="computer-choice">
+                <h2>Computer's Choice</h2>
+                <div id="computer-icon" class="icon"></div>
+            </div>
+        </div>
+        <div class="result-message" id="result-message"></div>
+        <table id="score-table">
+            <thead>
+                <tr>
+                    <th>Round</th>
+                    <th>Player</th>
+                    <th>Computer</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+            <tbody id="score-body">
+            </tbody>
+        </table>
+        <div class="overall-score">
+            <p>Round: <span id="round">1</span>/5</p>
+            <p>Your Points: <span id="playerPoints">0</span></p>
+            <p>Computer Points: <span id="computerPoints">0</span></p>
+        </div>
+        <div id="trophy-section" class="trophy-section" style="display: none;">
+            <div class="trophy">🏆</div>
+            <div id="winner-message" class="winner-message"></div>
+            <button id="restart-btn" class="restart-btn">Play Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
